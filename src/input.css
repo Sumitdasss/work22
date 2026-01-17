@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+   
+  @theme{
+   
+    --color-color1:#141414;
+    --color-color2:#E53E3E;
+    --color-color3:#7B7E86;
+    --color-color4:#E7E7E7;
+    --color-color5:#EBEBEB;
+    --font-display-primary1: "Zalando Sans SemiExpanded", sans-serif; 
+
+
+    
+
+}

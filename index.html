@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sliding Login/Signup - Tailwind</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+ 
+    <style>
+     
+        
+       .form-container {
+            transition: all 0.6s ease-in-out;
+        }
+  
+        .container.active .sign-in-container {
+            transform: translateX(100%);
+            opacity: 0;
+            z-index: 1;
+            pointer-events: none; 
+        }
+        .container.active .sign-up-container {
+            transform: translateX(150%);
+            opacity: 1;
+            z-index: 50; 
+            pointer-events: all; 
+        }
+        .container.active .overlay-container {
+            transform: translateX(-100%);
+        }
+        .container.active .overlay {
+            transform: translateX(50%);
+        }
+    </style>
+    <link rel="stylesheet" href="src/output.css">
+</head>
+<body class="bg-gray-100 flex items-center justify-center h-screen">
+
+    <div class="container relative w-[1500px] h-[1000px] bg-white rounded-2xl shadow-2xl overflow-hidden" id="container">
+        
+        <div class="w-[485px] ml-[120px] form-container sign-up-container absolute top-0 left-0   opacity-0 z-10 ">
+<h4 class="text-color1 text-[24px] font-semibold text-center pt-[100px]">Login Into Your Account</h4>
+<a href=""><div class="w-full h-[55px] bg-white border-2 border-primary13 flex items-center justify-center rounded-[7px] mt-[36px]">
+    <picture><img src="download-removebg-preview.png" alt="download-removebg-preview.png" class="h-[40px]"></picture>
+    <h4 class="text-[18px] text-color1 font-semibold">Login with Google</h4>
+</div>
+</a>
+<div class="flex items-center justify-between mt-[36px]">
+    <div class="w-full h-[2px] bg-color4"></div>
+    <div class="px-3 text-[18px] text-color1 font-semibold">OR</div>
+    <div class="w-full h-[2px] bg-color4"></div>
+</div>
+<h4 class="text-[16px] text-primary3 font-medium pt-[28px]">Username or email address</h4>
+<input type="text" class="w-full h-[55px] bg-white border-2 border-color5 pl-[20px] font-medium focus:outline-none rounded-[7px] mt-[20px]">
+<h4 class="text-[16px] text-color1 font-medium pt-[28px]">Password*</h4>
+<input type="password" class="w-full h-[55px] bg-white border-2 border-color5 pl-[20px] font-medium focus:outline-none rounded-[7px] mt-[20px]">
+<div class="flex mt-[20px]">
+    <input type="checkbox" checked="checked " class="checkbox  cursor-pointer bg-white border-2  border-color5 text-color3"/>
+    <h4 class="text-[16px] text-color3 font-medium pl-[10px]">Remember me</h4>
+</div>
+<button class="cursor-pointer w-full h-[55px] bg-red-600 group  flex items-center justify-center rounded-[7px] mt-[10px] hover:bg-white hover:border-2 border-color3 hover:transition-all 0.3s">
+ 
+    <h4 class="text-[18px] text-white font-semibold  group-hover:text-red-600 hover:transition-all 0.3s">Login Account<i class="fa-solid fa-right-to-bracket ml-[10px] group-hover:rotate-180 hover:transition-all 0.3s"></i></h4>
+</button>
+
+<a href="" class="text-[16px] text-primary3 font-medium pt-[20px] inline-block mt-[15px]">Lost your password?</a>
+<a href="https://sumitdasss.github.io/work21-Register-section/" class="text-[16px] text-red-600 font-medium pt-[20px] inline-block mt-[15px] ml-[5px]">Creat Your Account</a>
+
+</div>
+
+
+<div class="w-[485px] ml-[120px] form-container sign-in-container absolute top-0 left-0   z-20">
+<h4 class="text-color1 text-[24px] font-semibold text-center pt-[100px]">Create Your Account</h4>
+<a href=""><div class="w-full h-[55px] bg-white border-2 border-color3 flex items-center justify-center rounded-[7px] mt-[36px]">
+    <picture><img src="download-removebg-preview.png" alt="download-removebg-preview.png" class="h-[40px]"></picture>
+    <h4 class="text-[18px] text-color1 font-semibold">Login with Google</h4>
+</div>
+</a>
+<div class="flex items-center justify-between mt-[36px]">
+    <div class="w-full h-[2px] bg-color4"></div>
+    <div class="px-3 text-[18px] text-color1 font-semibold">OR</div>
+    <div class="w-full h-[2px] bg-color4"></div>
+</div>
+
+
+<h4 class="text-[16px] text-color1 font-medium pt-[28px]">Your Name*</h4>
+<input type="text" class="w-full h-[55px] bg-white border-2 border-color3 pl-[20px] font-medium focus:outline-none rounded-[7px] mt-[20px]">
+
+
+<h4 class="text-[16px] text-color1 font-medium pt-[28px]">Email Address*</h4>
+<input type="text" class="w-full h-[55px] bg-white border-2 border-color3 pl-[20px] font-medium focus:outline-none rounded-[7px] mt-[20px]">
+
+
+
+<h4 class="text-[16px] text-primary3 font-medium pt-[28px]">Password*</h4>
+<input type="password" class="w-full h-[55px] bg-white border-2 border-color3 pl-[20px] font-medium focus:outline-none rounded-[7px] mt-[20px]">
+
+
+
+<div class="flex mt-[20px]">
+    <input type="checkbox" checked="checked " class="checkbox  bg-white border-2 border-color3 text-color3"/>
+    <h4 class="text-[14px] text-color3 font-medium pl-[10px]">Subscribe to stay updated with new products and offers!</h4>
+</div>
+
+<div class="flex mt-[5px]">
+    <input type="checkbox" checked="checked " class="checkbox  bg-white border-2 border-color3 text-color3"/>
+    <h4 class="text-[16px] text-color3 font-medium pl-[10px]">I accept the <span class="text-primary3 underline"><a href=""> Terms / Privacy Policy</a></span></h4>
+</div>
+<button class="cursor-pointer w-full h-[55px] bg-red-600 group  flex items-center justify-center rounded-[7px] mt-[10px] hover:bg-white hover:border-2 border-primary1 hover:transition-all 0.3s">
+ 
+    <h4 class="text-[18px] text-white font-semibold  group-hover:text-red-600 hover:transition-all 0.3s">Register Account<i class="fa-solid fa-right-to-bracket ml-[10px] group-hover:rotate-180 hover:transition-all 0.3s"></i></h4>
+</button>
+
+<a href="" class="text-[16px] text-color1 font-medium pt-[20px] inline-block mt-[15px]">Already have an account?</a>
+<a href="https://sumitdasss.github.io/work21-Login-section/" class="text-[16px] text-red-600 font-medium pt-[20px] inline-block mt-[15px] ml-[5px]">Log in</a>
+
+</div>
+
+        
+
+        <div class="overlay-container absolute top-0 left-1/2 w-1/2 h-full overflow-hidden transition-transform duration-700 z-50">
+            <div class="overlay bg-gradient-to-l  via-red-900  text-white relative -left-full h-full w-[200%] transform translate-x-0 transition-transform duration-700">
+                
+                <div class="overlay-left absolute flex flex-col items-center justify-center  h-full w-1/2 text-center top-0 transform  transition-transform duration-700">
+                    <h1 class="text-3xl font-bold mb-4">Welcome Back!</h1>
+                    <p class="mb-6 ">To keep connected with us please login with your personal info</p>
+                    <button id="signIn" class="border  border-white px-10 py-2 rounded-full font-bold uppercase text-xs tracking-wider">Create Account</button>
+                </div>
+
+                <div class="overlay-right absolute right-0 flex flex-col items-center justify-center h-full w-1/2 px-10 text-center top-0 transition-transform duration-700">
+                    <h1 class="text-3xl font-bold mb-4">Hello, Friend!</h1>
+                    <p class="mb-6">Enter your personal details and start your journey with us</p>
+                    <button id="signUp" class="border border-white px-10 py-2 rounded-full font-bold uppercase text-xs tracking-wider">Login Account</button>
+                </div>
+                Register Account
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        const container = document.getElementById('container');
+        const signUpBtn = document.getElementById('signUp');
+        const signInBtn = document.getElementById('signIn');
+
+        signUpBtn.addEventListener('click', () => {
+            container.classList.add('active');
+        });
+
+        signInBtn.addEventListener('click', () => {
+            container.classList.remove('active');
+        });
+    </script>
+    <script src="js/script.js"></script>
+</body>
+</html>
+
+
+
+ 
+
